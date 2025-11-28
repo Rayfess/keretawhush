@@ -1,20 +1,12 @@
-export default function HeroShapes({ positions }) {
+export default function HeroShapes({ positions, className }) {
   return (
-    <>
+    <div className={`pointer-events-none absolute inset-0 ${className}`}>
       {positions.map((item, i) => (
         <div
           key={i}
-          className="pointer-events-none absolute"
+          className="absolute "
           style={{
             transform: `translate(${item.x}px, ${item.y}px) scale(${item.power})`,
-          }}
-          ref={(el) => {
-            const target = document.getElementById(item.target);
-            if (target && el) {
-              const rect = target.getBoundingClientRect();
-              el.style.left = `${rect.left + rect.width / 2}px`;
-              el.style.top = `${rect.top + window.scrollY}px`;
-            }
           }}
         >
           {item.type === "emoji" && (
@@ -25,6 +17,6 @@ export default function HeroShapes({ positions }) {
           )}
         </div>
       ))}
-    </>
+    </div>
   );
 }
