@@ -58,7 +58,7 @@ const Layout = ({ children }) => {
           onTheme={toggleTheme}
           currentTheme={theme}
         />
-        <main className="pt-16">
+        <main>
           {children}
           <Footer />
         </main>

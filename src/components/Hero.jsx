@@ -1,32 +1,37 @@
 import React from "react";
-import FloatingShapes from "./HeroShapes";
+import HeroShapes from "./HeroShapes";
 
-const Hero = () => {
+export default function Hero() {
   return (
-    <div className="min-h-screen relative text-center bg-base-200 ">
-      <button className="btn-circle btn-outline btn px-52 mt-5 text-nowrap">
-        <span>🆕</span>
-        <p>Now Avaiable - New Feature Lorem</p>
+    <div className="min-h-screen relative flex flex-col justify-center items-center text-center bg-base-200 overflow-hidden">
+      <button className="btn btn-outline rounded-full px-6 py-1 mb-10 flex gap-2 items-center z-10">
+        🆕 Now Available – New Feature Lorem
       </button>
 
-      <FloatingShapes />
+      {/* <HeroShapes /> */}
 
-      <h1 className="text-6xl font-bold leading-[1.1]">
-        Make <span className="text-gray-500">Awesome</span> Application With{" "}
-        <span className="font-black">Lenwy</span>
-      </h1>
-
-      <p className="max-w-2xl mx-auto mt-6 text-lg opacity-80">
-        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut et massa mi.
-        Aliquam in hendrerit urna. Pellentesque sit amet sapien fringilla.
-      </p>
-
-      <div className="mt-8 flex justify-center gap-4">
-        <button className="btn btn-dark px-6 rounded-xl">Get Started →</button>
-        <button className="btn px-6 rounded-xl">View Documentation</button>
+      <div className="font-bold leading-[1.15] tracking-tight z-10 flex gap-10">
+        <div>
+          <h3 className="text-2xl w-fit">Make</h3>
+          <h1 className="text-4xl text-gray-200 ms-5 w-fit">Awesome</h1>
+        </div>
+        <div>
+          <h1 className="text-4xl w-fit me-3">Application</h1>
+          <h3 className="text-2xl w-fit ms-auto">With</h3>
+        </div>
+        <h1 className="font-black text-6xl">Lenwy</h1>
       </div>
 
-      <div className="flex justify-center gap-10 mt-16 opacity-80">
+      <p className="max-w-xl mt-6 text-lg opacity-80 z-10">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut et massa mi.
+      </p>
+
+      <div className="flex gap-4 mt-8 z-10">
+        <button className="btn btn-dark rounded-xl px-8">Get Started →</button>
+        <button className="btn rounded-xl px-8">View Documentation</button>
+      </div>
+
+      <div className="flex gap-10 mt-16 opacity-80 text-sm z-10">
         <p>⚙ Easy Setup</p>
         <p>⏱ 24/7 Support</p>
         <p>📡 RESTFul APIs</p>
@@ -34,6 +39,4 @@ const Hero = () => {
       </div>
     </div>
   );
-};
-
-export default Hero;
+}
