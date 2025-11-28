@@ -8,9 +8,7 @@ export default function Hero() {
         🆕 Now Available – New Feature Lorem
       </button>
 
-      {/* <HeroShapes /> */}
-
-      <div className="font-bold leading-[1.15] tracking-tight z-10 flex gap-10">
+      <div className="font-bold leading-[1.15] tracking-tight z-10 flex gap-10 relative">
         <div>
           <h3 className="text-2xl w-fit">Make</h3>
           <h1 className="text-4xl text-gray-200 ms-5 w-fit">Awesome</h1>
@@ -22,8 +20,13 @@ export default function Hero() {
         <h1 className="font-black text-6xl">Lenwy</h1>
       </div>
 
+      <HeroShapes />
+
       <p className="max-w-xl mt-6 text-lg opacity-80 z-10">
-        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut et massa mi.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciunt,
+        molestiae earum odit minus est accusamus placeat quae distinctio tempore
+        culpa vero ratione adipisci ut tempora assumenda dicta cupiditate
+        perferendis quod!
       </p>
 
       <div className="flex gap-4 mt-8 z-10">
