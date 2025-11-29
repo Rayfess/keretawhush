@@ -9,7 +9,7 @@ import {
 export default function Hero() {
   return (
     <div className="min-h-screen relative flex flex-col justify-center items-center text-center bg-base-200 overflow-hidden">
-      <button className="btn btn-outline rounded-full px-6 py-1 mb-10 flex gap-2 items-center z-10">
+      <button className="btn btn-outline rounded-full px-6 py-1 mb-10 flex gap-2 items-center z-10 mt-20">
         🆕 Now Available – New Feature Lorem
       </button>
 
