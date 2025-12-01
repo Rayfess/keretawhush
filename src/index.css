@@ -9,3 +9,5 @@
     font-family: "DM Sans";
   }
 }
+
+@custom-variant dark (&:where([data-theme=light], [data-theme=dark] *));
