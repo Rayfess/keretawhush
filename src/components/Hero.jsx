@@ -8,8 +8,8 @@ import {
 
 export default function Hero() {
   return (
-    <div className="min-h-screen relative flex flex-col justify-center items-center text-center bg-base-200 overflow-hidden">
-      <button className="btn btn-outline rounded-full px-6 py-1 mb-10 flex gap-2 items-center z-10 mt-20">
+    <div className="bg-base-200 min-h-screen relative flex flex-col justify-center items-center text-center overflow-hidden py-10">
+      <button className="btn btn-outline rounded-full px-6 py-1 mt-20 lg:mt-0 lg:mb-20 mb-15 flex gap-2 items-center z-10">
         🆕 Now Available – New Feature Lorem
       </button>
 
@@ -64,7 +64,9 @@ export default function Hero() {
         <button className="btn btn-neutral rounded-md px-8">
           Get Started →
         </button>
-        <button className="btn rounded-md px-8">View Documentation</button>
+        <button className="btn btn-outline rounded-md px-8">
+          View Documentation
+        </button>
       </div>
 
       <div className="flex flex-col md:flex-row gap-10 mt-16 opacity-80 text-sm z-10">
