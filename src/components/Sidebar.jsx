@@ -9,22 +9,26 @@ const Sidebar = ({ isOpen, onClose }) => {
       ></label>
 
       <ul
-        className="menu bg-base-200 min-h-full w-80 p-4"
+        className="menu bg-base-200 flex gap-4 min-h-full pt-20 w-80 p-4"
         aria-modal="true"
         aria-hidden={!isOpen}
       >
-        <li>
-          <a>Feature</a>
+        <li className="mt-5">
+          <a href="#feature">Feature</a>
         </li>
         <li>
-          <a>Contact</a>
+          <a href="#contact">Contact</a>
         </li>
         <li>
-          <a>Docs</a>
+          <a href="#docs">Docs</a>
         </li>
         <li>
-          <a>FAQ</a>
+          <a href="#faq">FAQ</a>
         </li>
+
+        <button className="btn btn-outline w-42 rounded-md self-center ">
+          Get Started
+        </button>
       </ul>
     </div>
   );
